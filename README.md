@@ -2,7 +2,7 @@
 
 <img src="./assets/matrix.svg" width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=800&color=00FF41&center=true&vCenter=true&width=800&lines=root%40techgod143%3A~%23+access+granted+%E2%9C%85;WhatsApp+Bug+Bot+%E2%80%A2+Baileys+Multi+Device;Pairing+Code+%2B+QR+Login+%F0%9F%94%90;Deploy+%E2%80%A2+Run+%E2%80%A2+Dominate+%F0%9F%94%A5" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=800&color=00FF41&center=true&vCenter=true&width=620&lines=Access+Granted+%E2%9C%85;WhatsApp+Bug+Bot;Pairing+Code+%2B+QR+Login;Deploy+%E2%80%A2+Run+%E2%80%A2+Dominate" alt="Typing SVG" /></a>
 
 <p>
   <img src="https://img.shields.io/github/stars/techgod143/TECH-GOD-BUG-BOT?style=for-the-badge&color=00ff41&labelColor=000000" />
