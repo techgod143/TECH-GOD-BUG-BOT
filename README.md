@@ -27,10 +27,10 @@ root@techgod143:~# ./bugbot --info
 root@techgod143:~# ./bugbot --start
 [+] Connecting to WhatsApp...
 [+] Session loaded
-[✓] BOT ONLINE — .menu bhejo aur shuru karo
+[✓] BOT ONLINE — send .menu to get started
 ```
 
-## ⚡ Deploy Karo — 4 Steps
+## ⚡ Deploy in 4 Steps
 
 ```bash
 # 1. Clone
@@ -40,15 +40,15 @@ cd TECH-GOD-BUG-BOT
 # 2. Install
 npm install
 
-# 3. config.js me apna owner number daalo
+# 3. Add your owner number in config.js
 #    global.owner = "919876543210"
 
 # 4. Run
 npm start
 ```
 
-Phir terminal me **pairing code** aayega →
-WhatsApp → **Settings → Linked Devices → Link a Device → Link with phone number instead** → code daalo → ✅ **BOT ONLINE**
+A **pairing code** will appear in the terminal →
+WhatsApp → **Settings → Linked Devices → Link a Device → Link with phone number instead** → enter the code → ✅ **BOT ONLINE**
 
 ## 📱 Termux (Android)
 
@@ -63,20 +63,20 @@ npm start
 
 ## ☁️ Heroku / Panel
 
-1. Repo ko **Fork** karo
-2. Heroku / panel par GitHub se connect karo
-3. Config Vars set karo:
-   - `PHONE_NUMBER` = bot wala number (bina `+` ke)
-   - `OWNER_NUMBER` = tumhara number
-4. Deploy karo, logs me pairing code dekho
+1. **Fork** this repository
+2. Connect it to Heroku / your panel via GitHub
+3. Set the Config Vars:
+   - `PHONE_NUMBER` = the bot number (without `+`)
+   - `OWNER_NUMBER` = your number
+4. Deploy and check the logs for the pairing code
 
 ## 🤖 Commands
 
 ```bash
-.menu      # poora menu
+.menu      # full menu
 .ping      # bot status
 .alive     # bot online check
-.runtime   # kitni der se chal raha hai
+.runtime   # how long the bot has been running
 .owner     # owner info
 .repo      # repo link
 ```
@@ -98,10 +98,10 @@ npm start
 ## ⚠️ Warning
 
 ```bash
-[!] session folder kabhi share mat karo — usme WhatsApp login hota hai
-[!] Bot sirf apne number par chalao
-[!] Dusron ko pareshan / spam karne ke liye istemal mat karo
-[!] Number ban ka risk hamesha rehta hai — apni zimmedari par chalao
+[!] Never share the session folder — it contains your WhatsApp login
+[!] Run the bot only on your own number
+[!] Do not use it to harass or spam others
+[!] There is always a risk of a number ban — use at your own responsibility
 ```
 
 <div align="center">
@@ -113,7 +113,7 @@ npm start
 
 ```bash
 root@techgod143:~# exit
-logout — Code • Music • Dosti
+logout — Code • Music • Friendship
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:003300,100:000000&height=120&section=footer" width="100%" />
