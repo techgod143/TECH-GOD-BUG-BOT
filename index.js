@@ -43,7 +43,7 @@ async function startBot() {
   if (!sock.authState.creds.registered) {
     let number = global.phoneNumber;
     if (!number && process.stdin.isTTY) {
-      number = await ask("Bot wala WhatsApp number daalo (country code ke saath, bina + ke): ");
+      number = await ask("Enter the bot WhatsApp number (with country code, without +): ");
     }
     if (number) {
       number = number.replace(/[^0-9]/g, "");
@@ -68,12 +68,12 @@ async function startBot() {
     if (connection === "close") {
       const statusCode = lastDisconnect?.error?.output?.statusCode;
       const shouldReconnect = statusCode !== DisconnectReason.loggedOut;
-      console.log("Connection band hua. Reconnect:", shouldReconnect);
+      console.log("Connection closed. Reconnect:", shouldReconnect);
       if (shouldReconnect) startBot();
-      else console.log("Logout ho gaya. session folder delete karke dobara chalao.");
+      else console.log("Logged out. Delete the session folder and run again.");
     } else if (connection === "open") {
-      console.log(`\n✅ ${global.botName} ONLINE hai!`);
-      console.log(`Prefix: ${global.prefix}  |  Menu ke liye ${global.prefix}menu bhejo\n`);
+      console.log(`\n✅ ${global.botName} is ONLINE!`);
+      console.log(`Prefix: ${global.prefix}  |  Send ${global.prefix}menu for the menu\n`);
     }
   });
 
@@ -111,14 +111,14 @@ async function startBot() {
             `┃ ${global.prefix}owner\n` +
             `┃ ${global.prefix}repo\n` +
             `╰━━━━━━━━━━━━━━━━⬣\n\n` +
-            `💙 Code • Music • Dosti`
+            `💙 Code • Music • Friendship`
           );
           break;
         case "ping":
-          await reply(`🏓 Pong! Bot chal raha hai.\n⏱️ Runtime: ${runtime()}`);
+          await reply(`🏓 Pong! The bot is running.\n⏱️ Runtime: ${runtime()}`);
           break;
         case "alive":
-          await reply(`✅ *${global.botName}* online hai bhai!\n⏱️ Runtime: ${runtime()}`);
+          await reply(`✅ *${global.botName}* is online!\n⏱️ Runtime: ${runtime()}`);
           break;
         case "runtime":
           await reply(`⏱️ Bot runtime: *${runtime()}*`);
@@ -127,7 +127,7 @@ async function startBot() {
           await reply(`👑 *Owner:* Tech God\n📱 wa.me/${global.owner}\n▶️ youtube.com/@techgod143`);
           break;
         case "repo":
-          await reply(`📂 *Repo:* https://github.com/techgod143/TECH-GOD-BUG-BOT\n⭐ Star karna mat bhoolna!`);
+          await reply(`📂 *Repo:* https://github.com/techgod143/TECH-GOD-BUG-BOT\n⭐ Do not forget to star it!`);
           break;
         default:
           break;
