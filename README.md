@@ -1,108 +1,121 @@
 <div align="center">
 
-# 🔐 TECH GOD BUG BOT
+<img src="./assets/matrix.svg" width="100%" />
 
-### `ENCRYPTED`
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=800&color=00FF41&center=true&vCenter=true&width=620&lines=Access+Granted+%E2%9C%85;WhatsApp+Bug+Bot;Pairing+Code+%2B+QR+Login;Deploy+%E2%80%A2+Run+%E2%80%A2+Dominate" alt="Typing SVG" /></a>
+
+<p>
+  <img src="https://img.shields.io/github/stars/techgod143/TECH-GOD-BUG-BOT?style=for-the-badge&color=00ff41&labelColor=000000" />
+  <img src="https://img.shields.io/github/forks/techgod143/TECH-GOD-BUG-BOT?style=for-the-badge&color=00ff41&labelColor=000000" />
+  <img src="https://img.shields.io/github/watchers/techgod143/TECH-GOD-BUG-BOT?style=for-the-badge&color=00ff41&labelColor=000000" />
+  <img src="https://komarev.com/ghpvc/?username=techgod143&label=Visitors&color=00ff41&style=for-the-badge&base=1000" />
+</p>
 
 </div>
 
-```text
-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
+```bash
+root@techgod143:~# whoami
+Tech God — WhatsApp Bot Developer | Rampur, Uttar Pradesh
+
+root@techgod143:~# ./bugbot --info
+[✓] Baileys Multi Device
+[✓] Pairing Code + QR Login
+[✓] Auto Reconnect
+[✓] Owner / Premium System Ready
+[✓] Termux • Panel • Heroku Supported
+
+root@techgod143:~# ./bugbot --start
+[+] Connecting to WhatsApp...
+[+] Session loaded
+[✓] BOT ONLINE — send .menu to get started
+```
+
+## ⚡ Deploy in 4 Steps
+
+```bash
+# 1. Clone
+git clone https://github.com/techgod143/TECH-GOD-BUG-BOT
+cd TECH-GOD-BUG-BOT
+
+# 2. Install
+npm install
+
+# 3. Add your owner number in config.js
+#    global.owner = "919876543210"
+
+# 4. Run
+npm start
+```
+
+A **pairing code** will appear in the terminal →
+WhatsApp → **Settings → Linked Devices → Link a Device → Link with phone number instead** → enter the code → ✅ **BOT ONLINE**
+
+## 📱 Termux (Android)
+
+```bash
+pkg update && pkg upgrade
+pkg install git nodejs
+git clone https://github.com/techgod143/TECH-GOD-BUG-BOT
+cd TECH-GOD-BUG-BOT
+npm install
+npm start
+```
+
+## ☁️ Heroku / Panel
+
+1. **Fork** this repository
+2. Connect it to Heroku / your panel via GitHub
+3. Set the Config Vars:
+   - `PHONE_NUMBER` = the bot number (without `+`)
+   - `OWNER_NUMBER` = your number
+4. Deploy and check the logs for the pairing code
+
+## 🤖 Commands
+
+```bash
+.menu      # full menu
+.ping      # bot status
+.alive     # bot online check
+.runtime   # how long the bot has been running
+.owner     # owner info
+.repo      # repo link
+```
+
+## 🛠️ Stack
+
+<div align="center">
+
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![Baileys](https://img.shields.io/badge/Baileys-000000?style=for-the-badge&logo=whatsapp&logoColor=25D366)
+![Heroku](https://img.shields.io/badge/Heroku-000000?style=for-the-badge&logo=heroku&logoColor=9E7CC3)
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff41)
+
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=techgod143&repo=TECH-GOD-BUG-BOT&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00ff41&text_color=00ff41&icon_color=00ff41" />
+
+</div>
+
+## ⚠️ Warning
+
+```bash
+[!] Never share the session folder — it contains your WhatsApp login
+[!] Run the bot only on your own number
+[!] Do not use it to harass or spam others
+[!] There is always a risk of a number ban — use at your own responsibility
 ```
 
 <div align="center">
 
-`AES-256-CBC • Access Restricted`
+<a href="https://www.youtube.com/@techgod143"><img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=FF0000" /></a>
+<a href="https://instagram.com/musicgod143"><img src="https://img.shields.io/badge/@musicgod143-000000?style=for-the-badge&logo=instagram&logoColor=E4405F" /></a>
+<a href="https://instagram.com/techgod143"><img src="https://img.shields.io/badge/@techgod143-000000?style=for-the-badge&logo=instagram&logoColor=E4405F" /></a>
+<a href="https://github.com/techgod143"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff41" /></a>
+
+```bash
+root@techgod143:~# exit
+logout — Code • Music • Friendship
+```
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:003300,100:000000&height=120&section=footer" width="100%" />
 
 </div>
