@@ -5,6 +5,7 @@ const {
   DisconnectReason,
   fetchLatestBaileysVersion,
   makeCacheableSignalKeyStore,
+  Browsers,
 } = require("@whiskeysockets/baileys");
 const pino = require("pino");
 const readline = require("readline");
@@ -36,7 +37,7 @@ async function startBot() {
       creds: state.creds,
       keys: makeCacheableSignalKeyStore(state.keys, pino({ level: "silent" })),
     },
-    browser: ["Tech God Bot", "Chrome", "1.0.0"],
+    browser: Browsers.ubuntu("Chrome"),
   });
 
   // Pairing code login (PHONE_NUMBER set ho to)
