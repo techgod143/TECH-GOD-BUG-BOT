@@ -111,8 +111,7 @@ async function startBot() {
             `┃ ${global.prefix}runtime\n` +
             `┃ ${global.prefix}owner\n` +
             `┃ ${global.prefix}repo\n` +
-            `╰━━━━━━━━━━━━━━━━⬣\n\n` +
-            `💙 Code • Music • Friendship`
+            `╰━━━━━━━━━━━━━━━━⬣`
           );
           break;
         case "ping":

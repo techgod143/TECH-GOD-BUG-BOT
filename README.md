@@ -113,7 +113,7 @@ npm start
 
 ```bash
 root@techgod143:~# exit
-logout — Code • Music • Friendship
+logout
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:003300,100:000000&height=120&section=footer" width="100%" />
